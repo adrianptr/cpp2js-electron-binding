@@ -1,0 +1,51 @@
+// <electron/renderer> — The renderer process of Electron. Namespace electron:: (D-150).
+#pragma once
+#if !defined(__CPP2JS_PLATFORM_MIXED__)
+#error "<electron/renderer> needs --platform mixed"
+#endif
+#include <electron/__common>
+
+#include <electron/classes/renderer/context_bridge.hpp>
+#include <electron/classes/renderer/execution_script.hpp>
+#include <electron/classes/renderer/info.hpp>
+#include <electron/classes/renderer/ipc_renderer.hpp>
+#include <electron/classes/renderer/ipc_renderer_event.hpp>
+#include <electron/classes/renderer/memory_usage_details.hpp>
+#include <electron/classes/renderer/provider.hpp>
+#include <electron/classes/renderer/resource_usage.hpp>
+#include <electron/classes/renderer/web_frame.hpp>
+#include <electron/classes/renderer/web_utils.hpp>
+
+extern "JS" {
+namespace [[js::requires("electron", 45), js::module("electron")]] electron {
+
+[[js::name("contextBridge")]] extern ContextBridge *__contextBridge;
+[[js::name("ipcRenderer")]] extern IpcRenderer *__ipcRenderer;
+[[js::name("webFrame")]] extern WebFrame *__webFrame;
+[[js::name("webUtils")]] extern WebUtils *__webUtils;
+
+}  // namespace electron
+}  // extern "JS"
+
+namespace electron {
+
+// The modules.
+inline ContextBridge *contextBridge() { return __contextBridge; }
+inline IpcRenderer *ipcRenderer() { return __ipcRenderer; }
+inline WebFrame *webFrame() { return __webFrame; }
+inline WebUtils *webUtils() { return __webUtils; }
+
+inline IpcRenderer *IpcRendererEvent::sender() const { return __sender; }
+inline MemoryUsageDetails *ResourceUsage::images() const { return __images; }
+inline MemoryUsageDetails *ResourceUsage::scripts() const { return __scripts; }
+inline MemoryUsageDetails *ResourceUsage::cssStyleSheets() const { return __cssStyleSheets; }
+inline MemoryUsageDetails *ResourceUsage::xslStyleSheets() const { return __xslStyleSheets; }
+inline MemoryUsageDetails *ResourceUsage::fonts() const { return __fonts; }
+inline MemoryUsageDetails *ResourceUsage::other() const { return __other; }
+inline WebFrame *WebFrame::firstChild() const { return __firstChild; }
+inline WebFrame *WebFrame::nextSibling() const { return __nextSibling; }
+inline WebFrame *WebFrame::opener() const { return __opener; }
+inline WebFrame *WebFrame::parent() const { return __parent; }
+inline WebFrame *WebFrame::top() const { return __top; }
+
+}  // namespace electron

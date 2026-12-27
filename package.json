@@ -1,0 +1,36 @@
+{
+  "name": "cpp2js-electron-binding",
+  "version": "0.0.0",
+  "description": "cpp2js binding package for the Electron APIs.",
+  "keywords": [
+    "cpp2js",
+    "c++",
+    "bindings",
+    "electron"
+  ],
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adrianptr/cpp2js-electron-binding.git"
+  },
+  "homepage": "https://github.com/adrianptr/cpp2js-electron-binding#readme",
+  "bugs": {
+    "url": "https://github.com/adrianptr/cpp2js-electron-binding/issues"
+  },
+  "files": [
+    "include/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/Run.js"
+  },
+  "cpp2js": {
+    "libraries": [
+      "node"
+    ]
+  },
+  "dependencies": {
+    "cpp2js-node-binding": "github:adrianptr/cpp2js-node-binding"
+  }
+}

@@ -1,0 +1,752 @@
+// Shared by the <electron/...> headers: the modules of every process and the types more than one uses. Namespace electron:: (D-150).
+#pragma once
+#include <js>
+#include <string>
+#include <node/events>
+
+extern "JS" {
+namespace [[js::requires("electron", 45), js::module("electron")]] electron {
+
+class AboutPanelOptionsOptions;
+class ActivationArguments;
+class AddRepresentationOptions;
+class AdjustSelectionOptions;
+class Alternate;
+class Alternates;
+class Animate;
+class AnimationSettings;
+class App;
+class AppDetailsOptions;
+class AppShimHost;
+class ApplicationInfoForProtocolReturnValue;
+class AuthInfo;
+class AuthenticationResponseDetails;
+class AutoResizeOptions;
+class AutoUpdater;
+class BaseWindow;
+class BaseWindowConstructorOptions;
+class BitmapOptions;
+class BluetoothDevice;
+class BoundsOptions;
+class BrowserView;
+class BrowserViewConstructorOptions;
+class BrowserWindow;
+class BrowserWindowConstructorOptions;
+class CPUUsage;
+class Certificate;
+class CertificatePrincipal;
+class CertificateTrustDialogOptions;
+class Children;
+class ClearCodeCachesOptions;
+class ClearDataOptions;
+class ClearSharedDictionaryCacheForIsolationKeyOptions;
+class ClearStorageDataOptions;
+class ClientCertRequestParams;
+class ClientRequest;
+class ClientRequestConstructorOptions;
+class Clipboard;
+class ClipboardBookmark;
+class ClipboardItem;
+class CloseOpts;
+class Collections;
+class ColorSpace;
+class CommandLine;
+class Config;
+class Configuration;
+class Configurations;
+class ConfigureHostResolverOptions;
+class ConfigureWebAuthnOptions;
+class ContentTracing;
+class ContextBridge;
+class ContextMenuParams;
+class ContinueActivityDetails;
+class Cookie;
+class Cookies;
+class CookiesGetFilter;
+class CookiesSetDetails;
+class CrashReport;
+class CrashReporter;
+class CrashReporterStartOptions;
+class CreateFromBitmapOptions;
+class CreateFromBufferOptions;
+class CreateFromNamedImageOptions;
+class CreateInterruptedDownloadOptions;
+class CustomScheme;
+class Dark;
+class Debugger;
+class DecryptStringAsyncReturnValue;
+class DefaultFontFamily;
+class DesktopCapturer;
+class DesktopCapturerSource;
+class Details;
+class Dialog;
+class DidCreateWindowDetails;
+class Display;
+class DisplayBalloonOptions;
+class DisplayMediaRequestHandlerOpts;
+class Dock;
+class DownloadItem;
+class DownloadURLOptions;
+class EditFlags;
+class EnableNetworkEmulationOptions;
+class Endpoints;
+class Env;
+class ExecutionScript;
+class Extension;
+class Extensions;
+class FeatureReports;
+class FeedURLOptions;
+class FileFilter;
+class FileIconOptions;
+class FileSystemAccessRestrictedDetails;
+class FindInPageOptions;
+class FocusOptions;
+class ForkOptions;
+class FrameCreatedDetails;
+class FromPartitionOptions;
+class FromPathOptions;
+class GPUFeatureStatus;
+class GlobalShortcut;
+class HIDDevice;
+class HandlerDetails;
+class HidDeviceAddedDetails;
+class HidDeviceRemovedDetails;
+class HidDeviceRevokedDetails;
+class HighlightColorsOptions;
+class IgnoreMouseEventsOptions;
+class ImageView;
+class ImportCertificateOptions;
+class ImportSharedTextureOptions;
+class InAppPurchase;
+class IncomingMessage;
+class Info;
+class InitialState;
+class Input;
+class InputEvent;
+class InputReports;
+class InsertCSSOptions;
+class Interfaces;
+class IpcMain;
+class IpcMainEvent;
+class IpcMainInvokeEvent;
+class IpcMainServiceWorker;
+class IpcMainServiceWorkerEvent;
+class IpcMainServiceWorkerInvokeEvent;
+class IpcRenderer;
+class IpcRendererEvent;
+class Item;
+class JumpListCategory;
+class JumpListItem;
+class JumpListSettings;
+class KeyboardEvent;
+class KeyboardInputEvent;
+class LanguageModelAppendOptions;
+class LanguageModelCloneOptions;
+class LanguageModelCreateCoreOptions;
+class LanguageModelCreateOptions;
+class LanguageModelExpected;
+class LanguageModelMessage;
+class LanguageModelMessageContent;
+class LanguageModelPromptOptions;
+class LanguageModelUtility;
+class LaunchItems;
+class Light;
+class LoadExtensionOptions;
+class LoadFileOptions;
+class LoadURLOptions;
+class LocalAIHandler;
+class LoginItemSettings;
+class LoginItemSettingsOptions;
+class Margins;
+class Match;
+class MediaFlags;
+class MemoryInfo;
+class MemoryUsageDetails;
+class Menu;
+class MenuItem;
+class MenuItemBadge;
+class MenuItemConstructorOptions;
+class MessageBoxOptions;
+class MessageBoxReturnValue;
+class MessageBoxSyncOptions;
+class MessageChannelMain;
+class MessageDetails;
+class MessageEvent;
+class MessagePortMain;
+class MouseInputEvent;
+class MouseWheelInputEvent;
+class MoveToApplicationsFolderOptions;
+class NativeHeapProfilerOptions;
+class NativeImage;
+class NativePixmap;
+class NativeTheme;
+class NavigationEntry;
+class NavigationHistory;
+class Net;
+class NetLog;
+class Notification;
+class NotificationAction;
+class NotificationConstructorOptions;
+class NotificationResponse;
+class Offscreen;
+class OpenDevToolsOptions;
+class OpenDialogOptions;
+class OpenDialogReturnValue;
+class OpenDialogSyncOptions;
+class OpenExternalOptions;
+class Options;
+class Opts;
+class OutputReports;
+class PageRanges;
+class Parameters;
+class ParentPort;
+class Payment;
+class PaymentDiscount;
+class Planes;
+class Point;
+class PopupOptions;
+class PostBody;
+class PowerMonitor;
+class PowerSaveBlocker;
+class PreconnectOptions;
+class PreloadScript;
+class PreloadScriptRegistration;
+class PrintToPDFMargins;
+class PrintToPDFOptions;
+class PrinterInfo;
+class Privileges;
+class ProcessMetric;
+class Product;
+class ProductDiscount;
+class ProductSubscriptionPeriod;
+class ProgressBarOptions;
+class PromptAPIHandlerDetails;
+class Protocol;
+class ProtocolRequest;
+class ProtocolRoute;
+class ProtocolSource;
+class Provider;
+class ProxyConfig;
+class PurchaseProductOpts;
+class PushNotifications;
+class ReceivedSharedTextureData;
+class Rectangle;
+class Referrer;
+class RegistrationCompletedDetails;
+class RelaunchOptions;
+class RenderProcessGoneDetails;
+class ResizeOptions;
+class ResolveHostOptions;
+class ResolvedEndpoint;
+class ResolvedHost;
+class ResourceUsage;
+class ResponseConstraint;
+class RestoreOptions;
+class Result;
+class SafeStorage;
+class SaveDialogOptions;
+class SaveDialogReturnValue;
+class SaveDialogSyncOptions;
+class Screen;
+class ScrubberItem;
+class SegmentedControlSegment;
+class SelectHidDeviceDetails;
+class SelectUsbDeviceDetails;
+class SelectWebauthnAccountDetails;
+class SendSharedTextureOptions;
+class SerialPort;
+class SerialPortRevokedDetails;
+class ServiceWorkerInfo;
+class ServiceWorkerMain;
+class ServiceWorkers;
+class Session;
+class Settings;
+class ShareMenu;
+class SharedDictionaryInfo;
+class SharedDictionaryInfoOptions;
+class SharedDictionaryUsageInfo;
+class SharedTexture;
+class SharedTextureHandle;
+class SharedTextureImportTextureInfo;
+class SharedTextureImported;
+class SharedTextureImportedSubtle;
+class SharedTextureSubtle;
+class SharedWorkerInfo;
+class SharingItem;
+class Shell;
+class ShortcutDetails;
+class Size;
+class Source;
+class SourcesOptions;
+class StartAppShimServerOptions;
+class StartLoggingOptions;
+class StartTask;
+class SystemPreferences;
+class Task;
+class ThumbarButton;
+class TitleBarOverlay;
+class TitleBarOverlayOptions;
+class TitleOptions;
+class ToBitmapOptions;
+class ToDataURLOptions;
+class ToPNGOptions;
+class TouchBar;
+class TouchBarButton;
+class TouchBarColorPicker;
+class TouchBarConstructorOptions;
+class TouchBarGroup;
+class TouchBarLabel;
+class TouchBarOtherItemsProxy;
+class TouchBarPopover;
+class TouchBarScrubber;
+class TouchBarSegmentedControl;
+class TouchBarSlider;
+class TouchBarSpacer;
+class TouchId;
+class TraceBufferUsageReturnValue;
+class TraceCategoriesAndOptions;
+class TraceConfig;
+class Transaction;
+class Tray;
+class USBDevice;
+class UdpPortRange;
+class UploadData;
+class UploadFile;
+class UploadProgress;
+class UploadRawData;
+class UsbDeviceRevokedDetails;
+class UtilityProcess;
+class VibrancyOptions;
+class View;
+class VisibleOnAllWorkspacesOptions;
+class WebAuthnAccount;
+class WebContents;
+class WebContentsPrintOptions;
+class WebContentsView;
+class WebContentsViewConstructorOptions;
+class WebFrame;
+class WebFrameMain;
+class WebPreferences;
+class WebRTCUDPPortRange;
+class WebRequest;
+class WebRequestFilter;
+class WebSocket;
+class WebSocketOptions;
+class WebSource;
+class WebUtils;
+class WillResizeDetails;
+class WindowSessionEndEvent;
+class WindowStatePersistence;
+
+}  // namespace electron
+}  // extern "JS"
+
+#include <electron/classes/common/add_representation_options.hpp>
+#include <electron/classes/common/adjust_selection_options.hpp>
+#include <electron/classes/common/alternate.hpp>
+#include <electron/classes/common/alternates.hpp>
+#include <electron/classes/common/animate.hpp>
+#include <electron/classes/common/animation_settings.hpp>
+#include <electron/classes/common/app_details_options.hpp>
+#include <electron/classes/common/app_shim_host.hpp>
+#include <electron/classes/common/auth_info.hpp>
+#include <electron/classes/common/authentication_response_details.hpp>
+#include <electron/classes/common/auto_resize_options.hpp>
+#include <electron/classes/common/base_window.hpp>
+#include <electron/classes/common/base_window_constructor_options.hpp>
+#include <electron/classes/common/bitmap_options.hpp>
+#include <electron/classes/common/bluetooth_device.hpp>
+#include <electron/classes/common/bounds_options.hpp>
+#include <electron/classes/common/browser_view.hpp>
+#include <electron/classes/common/browser_view_constructor_options.hpp>
+#include <electron/classes/common/browser_window.hpp>
+#include <electron/classes/common/browser_window_constructor_options.hpp>
+#include <electron/classes/common/certificate.hpp>
+#include <electron/classes/common/certificate_principal.hpp>
+#include <electron/classes/common/children.hpp>
+#include <electron/classes/common/clear_code_caches_options.hpp>
+#include <electron/classes/common/clear_data_options.hpp>
+#include <electron/classes/common/clear_shared_dictionary_cache_for_isolation_key_options.hpp>
+#include <electron/classes/common/clear_storage_data_options.hpp>
+#include <electron/classes/common/client_request.hpp>
+#include <electron/classes/common/client_request_constructor_options.hpp>
+#include <electron/classes/common/close_opts.hpp>
+#include <electron/classes/common/collections.hpp>
+#include <electron/classes/common/color_space.hpp>
+#include <electron/classes/common/config.hpp>
+#include <electron/classes/common/configuration.hpp>
+#include <electron/classes/common/configurations.hpp>
+#include <electron/classes/common/context_menu_params.hpp>
+#include <electron/classes/common/cookie.hpp>
+#include <electron/classes/common/cookies.hpp>
+#include <electron/classes/common/cookies_get_filter.hpp>
+#include <electron/classes/common/cookies_set_details.hpp>
+#include <electron/classes/common/crash_report.hpp>
+#include <electron/classes/common/crash_reporter.hpp>
+#include <electron/classes/common/crash_reporter_start_options.hpp>
+#include <electron/classes/common/create_from_bitmap_options.hpp>
+#include <electron/classes/common/create_from_buffer_options.hpp>
+#include <electron/classes/common/create_from_named_image_options.hpp>
+#include <electron/classes/common/create_interrupted_download_options.hpp>
+#include <electron/classes/common/custom_scheme.hpp>
+#include <electron/classes/common/dark.hpp>
+#include <electron/classes/common/debugger.hpp>
+#include <electron/classes/common/default_font_family.hpp>
+#include <electron/classes/common/did_create_window_details.hpp>
+#include <electron/classes/common/display_media_request_handler_opts.hpp>
+#include <electron/classes/common/download_item.hpp>
+#include <electron/classes/common/download_url_options.hpp>
+#include <electron/classes/common/edit_flags.hpp>
+#include <electron/classes/common/enable_network_emulation_options.hpp>
+#include <electron/classes/common/endpoints.hpp>
+#include <electron/classes/common/env.hpp>
+#include <electron/classes/common/extension.hpp>
+#include <electron/classes/common/extensions.hpp>
+#include <electron/classes/common/feature_reports.hpp>
+#include <electron/classes/common/file_filter.hpp>
+#include <electron/classes/common/file_system_access_restricted_details.hpp>
+#include <electron/classes/common/find_in_page_options.hpp>
+#include <electron/classes/common/fork_options.hpp>
+#include <electron/classes/common/frame_created_details.hpp>
+#include <electron/classes/common/from_partition_options.hpp>
+#include <electron/classes/common/from_path_options.hpp>
+#include <electron/classes/common/hid_device.hpp>
+#include <electron/classes/common/handler_details.hpp>
+#include <electron/classes/common/hid_device_added_details.hpp>
+#include <electron/classes/common/hid_device_removed_details.hpp>
+#include <electron/classes/common/hid_device_revoked_details.hpp>
+#include <electron/classes/common/highlight_colors_options.hpp>
+#include <electron/classes/common/ignore_mouse_events_options.hpp>
+#include <electron/classes/common/import_shared_texture_options.hpp>
+#include <electron/classes/common/incoming_message.hpp>
+#include <electron/classes/common/input.hpp>
+#include <electron/classes/common/input_event.hpp>
+#include <electron/classes/common/input_reports.hpp>
+#include <electron/classes/common/insert_css_options.hpp>
+#include <electron/classes/common/interfaces.hpp>
+#include <electron/classes/common/ipc_main.hpp>
+#include <electron/classes/common/ipc_main_event.hpp>
+#include <electron/classes/common/ipc_main_invoke_event.hpp>
+#include <electron/classes/common/ipc_main_service_worker.hpp>
+#include <electron/classes/common/ipc_main_service_worker_event.hpp>
+#include <electron/classes/common/ipc_main_service_worker_invoke_event.hpp>
+#include <electron/classes/common/item.hpp>
+#include <electron/classes/common/keyboard_input_event.hpp>
+#include <electron/classes/common/light.hpp>
+#include <electron/classes/common/load_extension_options.hpp>
+#include <electron/classes/common/load_file_options.hpp>
+#include <electron/classes/common/load_url_options.hpp>
+#include <electron/classes/common/margins.hpp>
+#include <electron/classes/common/match.hpp>
+#include <electron/classes/common/media_flags.hpp>
+#include <electron/classes/common/menu.hpp>
+#include <electron/classes/common/menu_item.hpp>
+#include <electron/classes/common/menu_item_badge.hpp>
+#include <electron/classes/common/menu_item_constructor_options.hpp>
+#include <electron/classes/common/message_details.hpp>
+#include <electron/classes/common/message_event.hpp>
+#include <electron/classes/common/message_port_main.hpp>
+#include <electron/classes/common/mouse_input_event.hpp>
+#include <electron/classes/common/mouse_wheel_input_event.hpp>
+#include <electron/classes/common/native_image.hpp>
+#include <electron/classes/common/native_pixmap.hpp>
+#include <electron/classes/common/navigation_entry.hpp>
+#include <electron/classes/common/navigation_history.hpp>
+#include <electron/classes/common/net.hpp>
+#include <electron/classes/common/net_log.hpp>
+#include <electron/classes/common/offscreen.hpp>
+#include <electron/classes/common/open_dev_tools_options.hpp>
+#include <electron/classes/common/open_external_options.hpp>
+#include <electron/classes/common/options.hpp>
+#include <electron/classes/common/opts.hpp>
+#include <electron/classes/common/output_reports.hpp>
+#include <electron/classes/common/page_ranges.hpp>
+#include <electron/classes/common/parameters.hpp>
+#include <electron/classes/common/planes.hpp>
+#include <electron/classes/common/point.hpp>
+#include <electron/classes/common/popup_options.hpp>
+#include <electron/classes/common/post_body.hpp>
+#include <electron/classes/common/preconnect_options.hpp>
+#include <electron/classes/common/preload_script.hpp>
+#include <electron/classes/common/preload_script_registration.hpp>
+#include <electron/classes/common/print_to_pdf_margins.hpp>
+#include <electron/classes/common/print_to_pdf_options.hpp>
+#include <electron/classes/common/printer_info.hpp>
+#include <electron/classes/common/privileges.hpp>
+#include <electron/classes/common/progress_bar_options.hpp>
+#include <electron/classes/common/protocol.hpp>
+#include <electron/classes/common/protocol_request.hpp>
+#include <electron/classes/common/protocol_route.hpp>
+#include <electron/classes/common/protocol_source.hpp>
+#include <electron/classes/common/proxy_config.hpp>
+#include <electron/classes/common/received_shared_texture_data.hpp>
+#include <electron/classes/common/rectangle.hpp>
+#include <electron/classes/common/referrer.hpp>
+#include <electron/classes/common/registration_completed_details.hpp>
+#include <electron/classes/common/render_process_gone_details.hpp>
+#include <electron/classes/common/resize_options.hpp>
+#include <electron/classes/common/resolve_host_options.hpp>
+#include <electron/classes/common/resolved_endpoint.hpp>
+#include <electron/classes/common/resolved_host.hpp>
+#include <electron/classes/common/restore_options.hpp>
+#include <electron/classes/common/result.hpp>
+#include <electron/classes/common/save_dialog_options.hpp>
+#include <electron/classes/common/scrubber_item.hpp>
+#include <electron/classes/common/segmented_control_segment.hpp>
+#include <electron/classes/common/select_hid_device_details.hpp>
+#include <electron/classes/common/select_usb_device_details.hpp>
+#include <electron/classes/common/select_webauthn_account_details.hpp>
+#include <electron/classes/common/send_shared_texture_options.hpp>
+#include <electron/classes/common/serial_port.hpp>
+#include <electron/classes/common/serial_port_revoked_details.hpp>
+#include <electron/classes/common/service_worker_info.hpp>
+#include <electron/classes/common/service_worker_main.hpp>
+#include <electron/classes/common/service_workers.hpp>
+#include <electron/classes/common/session.hpp>
+#include <electron/classes/common/shared_dictionary_info.hpp>
+#include <electron/classes/common/shared_dictionary_info_options.hpp>
+#include <electron/classes/common/shared_dictionary_usage_info.hpp>
+#include <electron/classes/common/shared_texture.hpp>
+#include <electron/classes/common/shared_texture_handle.hpp>
+#include <electron/classes/common/shared_texture_import_texture_info.hpp>
+#include <electron/classes/common/shared_texture_imported.hpp>
+#include <electron/classes/common/shared_texture_imported_subtle.hpp>
+#include <electron/classes/common/shared_texture_subtle.hpp>
+#include <electron/classes/common/shared_worker_info.hpp>
+#include <electron/classes/common/sharing_item.hpp>
+#include <electron/classes/common/shell.hpp>
+#include <electron/classes/common/shortcut_details.hpp>
+#include <electron/classes/common/size.hpp>
+#include <electron/classes/common/source.hpp>
+#include <electron/classes/common/start_logging_options.hpp>
+#include <electron/classes/common/start_task.hpp>
+#include <electron/classes/common/system_preferences.hpp>
+#include <electron/classes/common/thumbar_button.hpp>
+#include <electron/classes/common/title_bar_overlay.hpp>
+#include <electron/classes/common/title_bar_overlay_options.hpp>
+#include <electron/classes/common/to_bitmap_options.hpp>
+#include <electron/classes/common/to_data_url_options.hpp>
+#include <electron/classes/common/to_png_options.hpp>
+#include <electron/classes/common/touch_bar.hpp>
+#include <electron/classes/common/touch_bar_button.hpp>
+#include <electron/classes/common/touch_bar_color_picker.hpp>
+#include <electron/classes/common/touch_bar_constructor_options.hpp>
+#include <electron/classes/common/touch_bar_group.hpp>
+#include <electron/classes/common/touch_bar_label.hpp>
+#include <electron/classes/common/touch_bar_other_items_proxy.hpp>
+#include <electron/classes/common/touch_bar_popover.hpp>
+#include <electron/classes/common/touch_bar_scrubber.hpp>
+#include <electron/classes/common/touch_bar_segmented_control.hpp>
+#include <electron/classes/common/touch_bar_slider.hpp>
+#include <electron/classes/common/touch_bar_spacer.hpp>
+#include <electron/classes/common/usb_device.hpp>
+#include <electron/classes/common/udp_port_range.hpp>
+#include <electron/classes/common/upload_data.hpp>
+#include <electron/classes/common/upload_file.hpp>
+#include <electron/classes/common/upload_progress.hpp>
+#include <electron/classes/common/upload_raw_data.hpp>
+#include <electron/classes/common/usb_device_revoked_details.hpp>
+#include <electron/classes/common/utility_process.hpp>
+#include <electron/classes/common/vibrancy_options.hpp>
+#include <electron/classes/common/view.hpp>
+#include <electron/classes/common/visible_on_all_workspaces_options.hpp>
+#include <electron/classes/common/web_authn_account.hpp>
+#include <electron/classes/common/web_contents.hpp>
+#include <electron/classes/common/web_contents_print_options.hpp>
+#include <electron/classes/common/web_frame_main.hpp>
+#include <electron/classes/common/web_preferences.hpp>
+#include <electron/classes/common/web_rtcudp_port_range.hpp>
+#include <electron/classes/common/web_request.hpp>
+#include <electron/classes/common/web_request_filter.hpp>
+#include <electron/classes/common/web_source.hpp>
+#include <electron/classes/common/will_resize_details.hpp>
+#include <electron/classes/common/window_session_end_event.hpp>
+#include <electron/classes/common/window_state_persistence.hpp>
+
+extern "JS" {
+namespace [[js::requires("electron", 45), js::module("electron")]] electron {
+
+[[js::name("crashReporter")]] extern CrashReporter *__crashReporter;
+[[js::name("sharedTexture")]] extern SharedTexture *__sharedTexture;
+[[js::name("shell")]] extern Shell *__shell;
+
+}  // namespace electron
+}  // extern "JS"
+
+namespace electron {
+
+// The modules.
+inline CrashReporter *crashReporter() { return __crashReporter; }
+inline SharedTexture *sharedTexture() { return __sharedTexture; }
+inline Shell *shell() { return __shell; }
+
+inline js::Array<Endpoints *> Alternate::endpoints() const { return __endpoints; }
+inline View *BaseWindow::contentView() const { return __contentView; }
+inline AppShimHost *BaseWindowConstructorOptions::appShim() const { return __appShim; }
+inline BaseWindow *BaseWindowConstructorOptions::parent() const { return __parent; }
+inline Point *BaseWindowConstructorOptions::trafficLightPosition() const { return __trafficLightPosition; }
+inline ColorSpace *BitmapOptions::colorSpace() const { return __colorSpace; }
+inline WebContents *BrowserView::webContents() const { return __webContents; }
+inline WebPreferences *BrowserViewConstructorOptions::webPreferences() const { return __webPreferences; }
+inline WebContents *BrowserWindow::webContents() const { return __webContents; }
+inline AppShimHost *BrowserWindowConstructorOptions::appShim() const { return __appShim; }
+inline BaseWindow *BrowserWindowConstructorOptions::parent() const { return __parent; }
+inline Point *BrowserWindowConstructorOptions::trafficLightPosition() const { return __trafficLightPosition; }
+inline WebPreferences *BrowserWindowConstructorOptions::webPreferences() const { return __webPreferences; }
+inline CertificatePrincipal *Certificate::issuer() const { return __issuer; }
+inline Certificate *Certificate::issuerCert() const { return __issuerCert; }
+inline CertificatePrincipal *Certificate::subject() const { return __subject; }
+inline Session *ClientRequestConstructorOptions::session() const { return __session; }
+inline js::Array<Children *> Collections::children() const { return __children; }
+inline js::Array<InputReports *> Collections::inputReports() const { return __inputReports; }
+inline js::Array<OutputReports *> Collections::outputReports() const { return __outputReports; }
+inline js::Array<FeatureReports *> Collections::featureReports() const { return __featureReports; }
+inline js::Array<Interfaces *> Configuration::interfaces() const { return __interfaces; }
+inline Rectangle *ContextMenuParams::selectionRect() const { return __selectionRect; }
+inline Referrer *ContextMenuParams::referrerPolicy() const { return __referrerPolicy; }
+inline MediaFlags *ContextMenuParams::mediaFlags() const { return __mediaFlags; }
+inline EditFlags *ContextMenuParams::editFlags() const { return __editFlags; }
+inline Privileges *CustomScheme::privileges() const { return __privileges; }
+inline BrowserWindowConstructorOptions *DidCreateWindowDetails::options() const { return __options; }
+inline Referrer *DidCreateWindowDetails::referrer() const { return __referrer; }
+inline PostBody *DidCreateWindowDetails::postBody() const { return __postBody; }
+inline Env *ForkOptions::env() const { return __env; }
+inline Session *ForkOptions::session() const { return __session; }
+inline js::Array<Collections *> HIDDevice::collections() const { return __collections; }
+inline Referrer *HandlerDetails::referrer() const { return __referrer; }
+inline PostBody *HandlerDetails::postBody() const { return __postBody; }
+inline HIDDevice *HidDeviceAddedDetails::device() const { return __device; }
+inline HIDDevice *HidDeviceRemovedDetails::device() const { return __device; }
+inline HIDDevice *HidDeviceRevokedDetails::device() const { return __device; }
+inline Light *HighlightColorsOptions::light() const { return __light; }
+inline Dark *HighlightColorsOptions::dark() const { return __dark; }
+inline SharedTextureImportTextureInfo *ImportSharedTextureOptions::textureInfo() const { return __textureInfo; }
+inline Alternate *Interfaces::alternate() const { return __alternate; }
+inline js::Array<Alternates *> Interfaces::alternates() const { return __alternates; }
+inline js::Array<MessagePortMain *> IpcMainEvent::ports() const { return __ports; }
+inline WebContents *IpcMainEvent::sender() const { return __sender; }
+inline WebContents *IpcMainInvokeEvent::sender() const { return __sender; }
+inline js::Array<MessagePortMain *> IpcMainServiceWorkerEvent::ports() const { return __ports; }
+inline ServiceWorkerMain *IpcMainServiceWorkerEvent::serviceWorker() const { return __serviceWorker; }
+inline Session *IpcMainServiceWorkerEvent::session() const { return __session; }
+inline ServiceWorkerMain *IpcMainServiceWorkerInvokeEvent::serviceWorker() const { return __serviceWorker; }
+inline Session *IpcMainServiceWorkerInvokeEvent::session() const { return __session; }
+inline js::Array<MenuItem *> Menu::items() const { return __items; }
+inline MenuItemBadge *MenuItem::badge() const { return __badge; }
+inline Menu *MenuItem::menu() const { return __menu; }
+inline SharingItem *MenuItem::sharingItem() const { return __sharingItem; }
+inline Menu *MenuItem::submenu() const { return __submenu; }
+inline SharingItem *MenuItemConstructorOptions::sharingItem() const { return __sharingItem; }
+inline MenuItemBadge *MenuItemConstructorOptions::badge() const { return __badge; }
+inline js::Array<MessagePortMain *> MessageEvent::ports() const { return __ports; }
+inline js::Array<Planes *> NativePixmap::planes() const { return __planes; }
+inline Size *Parameters::screenSize() const { return __screenSize; }
+inline Point *Parameters::viewPosition() const { return __viewPosition; }
+inline Size *Parameters::viewSize() const { return __viewSize; }
+inline BaseWindow *PopupOptions::window() const { return __window; }
+inline WebFrameMain *PopupOptions::frame() const { return __frame; }
+inline PrintToPDFMargins *PrintToPDFOptions::margins() const { return __margins; }
+inline Options *PrinterInfo::options() const { return __options; }
+inline js::Array<UploadData *> ProtocolRequest::uploadData() const { return __uploadData; }
+inline Match *ProtocolRoute::match() const { return __match; }
+inline Source *ProtocolRoute::source() const { return __source; }
+inline js::Array<ProtocolRoute *> ProtocolSource::routes() const { return __routes; }
+inline SharedTextureImported *ReceivedSharedTextureData::importedSharedTexture() const { return __importedSharedTexture; }
+inline js::Array<ResolvedEndpoint *> ResolvedHost::endpoints() const { return __endpoints; }
+inline js::Array<NavigationEntry *> RestoreOptions::entries() const { return __entries; }
+inline Rectangle *Result::selectionArea() const { return __selectionArea; }
+inline js::Array<FileFilter *> SaveDialogOptions::filters() const { return __filters; }
+inline NativeImage *ScrubberItem::icon() const { return __icon; }
+inline NativeImage *SegmentedControlSegment::icon() const { return __icon; }
+inline js::Array<HIDDevice *> SelectHidDeviceDetails::deviceList() const { return __deviceList; }
+inline js::Array<USBDevice *> SelectUsbDeviceDetails::deviceList() const { return __deviceList; }
+inline js::Array<WebAuthnAccount *> SelectWebauthnAccountDetails::accounts() const { return __accounts; }
+inline WebFrameMain *SendSharedTextureOptions::frame() const { return __frame; }
+inline SharedTextureImported *SendSharedTextureOptions::importedSharedTexture() const { return __importedSharedTexture; }
+inline SerialPort *SerialPortRevokedDetails::port() const { return __port; }
+inline IpcMainServiceWorker *ServiceWorkerMain::ipc() const { return __ipc; }
+inline Cookies *Session::cookies() const { return __cookies; }
+inline Extensions *Session::extensions() const { return __extensions; }
+inline NetLog *Session::netLog() const { return __netLog; }
+inline Protocol *Session::protocol() const { return __protocol; }
+inline ServiceWorkers *Session::serviceWorkers() const { return __serviceWorkers; }
+inline WebRequest *Session::webRequest() const { return __webRequest; }
+inline SharedTextureSubtle *SharedTexture::subtle() const { return __subtle; }
+inline NativePixmap *SharedTextureHandle::nativePixmap() const { return __nativePixmap; }
+inline Size *SharedTextureImportTextureInfo::codedSize() const { return __codedSize; }
+inline ColorSpace *SharedTextureImportTextureInfo::colorSpace() const { return __colorSpace; }
+inline SharedTextureHandle *SharedTextureImportTextureInfo::handle() const { return __handle; }
+inline Rectangle *SharedTextureImportTextureInfo::visibleRect() const { return __visibleRect; }
+inline SharedTextureImportedSubtle *SharedTextureImported::subtle() const { return __subtle; }
+inline NativeImage *ThumbarButton::icon() const { return __icon; }
+inline ColorSpace *ToBitmapOptions::colorSpace() const { return __colorSpace; }
+inline TouchBarButton *TouchBar::createButton(const js::Value &options) {
+  return static_cast<TouchBarButton *>(js::Value::require("electron").get("TouchBar").get("TouchBarButton").construct(options));
+}
+inline TouchBarColorPicker *TouchBar::createColorPicker(const js::Value &options) {
+  return static_cast<TouchBarColorPicker *>(js::Value::require("electron").get("TouchBar").get("TouchBarColorPicker").construct(options));
+}
+inline TouchBarGroup *TouchBar::createGroup(const js::Value &options) {
+  return static_cast<TouchBarGroup *>(js::Value::require("electron").get("TouchBar").get("TouchBarGroup").construct(options));
+}
+inline TouchBarLabel *TouchBar::createLabel(const js::Value &options) {
+  return static_cast<TouchBarLabel *>(js::Value::require("electron").get("TouchBar").get("TouchBarLabel").construct(options));
+}
+inline TouchBarOtherItemsProxy *TouchBar::createOtherItemsProxy() {
+  return static_cast<TouchBarOtherItemsProxy *>(js::Value::require("electron").get("TouchBar").get("TouchBarOtherItemsProxy").construct());
+}
+inline TouchBarPopover *TouchBar::createPopover(const js::Value &options) {
+  return static_cast<TouchBarPopover *>(js::Value::require("electron").get("TouchBar").get("TouchBarPopover").construct(options));
+}
+inline TouchBarScrubber *TouchBar::createScrubber(const js::Value &options) {
+  return static_cast<TouchBarScrubber *>(js::Value::require("electron").get("TouchBar").get("TouchBarScrubber").construct(options));
+}
+inline TouchBarSegmentedControl *TouchBar::createSegmentedControl(const js::Value &options) {
+  return static_cast<TouchBarSegmentedControl *>(js::Value::require("electron").get("TouchBar").get("TouchBarSegmentedControl").construct(options));
+}
+inline TouchBarSlider *TouchBar::createSlider(const js::Value &options) {
+  return static_cast<TouchBarSlider *>(js::Value::require("electron").get("TouchBar").get("TouchBarSlider").construct(options));
+}
+inline TouchBarSpacer *TouchBar::createSpacer(const js::Value &options) {
+  return static_cast<TouchBarSpacer *>(js::Value::require("electron").get("TouchBar").get("TouchBarSpacer").construct(options));
+}
+inline NativeImage *TouchBarButton::icon() const { return __icon; }
+inline NativeImage *TouchBarPopover::icon() const { return __icon; }
+inline js::Array<ScrubberItem *> TouchBarScrubber::items() const { return __items; }
+inline js::Array<SegmentedControlSegment *> TouchBarSegmentedControl::segments() const { return __segments; }
+inline Configuration *USBDevice::configuration() const { return __configuration; }
+inline js::Array<Configurations *> USBDevice::configurations() const { return __configurations; }
+inline USBDevice *UsbDeviceRevokedDetails::device() const { return __device; }
+inline js::Array<View *> View::children() const { return __children; }
+inline Debugger *WebContents::debugger() const { return __debugger; }
+inline IpcMain *WebContents::ipc() const { return __ipc; }
+inline WebFrameMain *WebContents::mainFrame() const { return __mainFrame; }
+inline NavigationHistory *WebContents::navigationHistory() const { return __navigationHistory; }
+inline Session *WebContents::session() const { return __session; }
+inline Margins *WebContentsPrintOptions::margins() const { return __margins; }
+inline js::Array<PageRanges *> WebContentsPrintOptions::pageRanges() const { return __pageRanges; }
+inline js::Array<WebFrameMain *> WebFrameMain::frames() const { return __frames; }
+inline js::Array<WebFrameMain *> WebFrameMain::framesInSubtree() const { return __framesInSubtree; }
+inline IpcMain *WebFrameMain::ipc() const { return __ipc; }
+inline DefaultFontFamily *WebPreferences::defaultFontFamily() const { return __defaultFontFamily; }
+inline Session *WebPreferences::session() const { return __session; }
+inline WebFrameMain *ContextMenuParams::frame() const { return __frame; }
+inline WebFrameMain *FileSystemAccessRestrictedDetails::frame() const { return __frame; }
+inline WebContents *FileSystemAccessRestrictedDetails::webContents() const { return __webContents; }
+inline WebFrameMain *FrameCreatedDetails::frame() const { return __frame; }
+inline WebFrameMain *HidDeviceAddedDetails::frame() const { return __frame; }
+inline WebFrameMain *HidDeviceRemovedDetails::frame() const { return __frame; }
+inline WebFrameMain *IpcMainEvent::senderFrame() const { return __senderFrame; }
+inline WebFrameMain *IpcMainInvokeEvent::senderFrame() const { return __senderFrame; }
+inline WebFrameMain *SelectHidDeviceDetails::frame() const { return __frame; }
+inline WebFrameMain *SelectUsbDeviceDetails::frame() const { return __frame; }
+inline WebFrameMain *SelectWebauthnAccountDetails::frame() const { return __frame; }
+inline WebFrameMain *SerialPortRevokedDetails::frame() const { return __frame; }
+inline WebContents *WebContents::devToolsWebContents() const { return __devToolsWebContents; }
+inline WebFrameMain *WebContents::focusedFrame() const { return __focusedFrame; }
+inline WebContents *WebContents::hostWebContents() const { return __hostWebContents; }
+inline WebFrameMain *WebContents::opener() const { return __opener; }
+inline WebFrameMain *WebFrameMain::parent() const { return __parent; }
+inline WebFrameMain *WebFrameMain::top() const { return __top; }
+
+}  // namespace electron

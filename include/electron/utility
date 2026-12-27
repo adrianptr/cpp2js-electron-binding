@@ -1,0 +1,52 @@
+// <electron/utility> — A utility process of Electron. Namespace electron:: (D-150).
+#pragma once
+#if !defined(__CPP2JS_PLATFORM_NODE__) && !defined(__CPP2JS_PLATFORM_MIXED__)
+#error "<electron/utility> needs --platform node or mixed"
+#endif
+#include <electron/__common>
+
+#include <electron/classes/utility/initial_state.hpp>
+#include <electron/classes/utility/language_model_append_options.hpp>
+#include <electron/classes/utility/language_model_clone_options.hpp>
+#include <electron/classes/utility/language_model_create_core_options.hpp>
+#include <electron/classes/utility/language_model_create_options.hpp>
+#include <electron/classes/utility/language_model_expected.hpp>
+#include <electron/classes/utility/language_model_message.hpp>
+#include <electron/classes/utility/language_model_message_content.hpp>
+#include <electron/classes/utility/language_model_prompt_options.hpp>
+#include <electron/classes/utility/language_model_utility.hpp>
+#include <electron/classes/utility/local_ai_handler.hpp>
+#include <electron/classes/utility/parent_port.hpp>
+#include <electron/classes/utility/prompt_api_handler_details.hpp>
+#include <electron/classes/utility/response_constraint.hpp>
+
+extern "JS" {
+namespace [[js::requires("electron", 45), js::module("electron")]] electron {
+
+[[js::name("localAIHandler")]] extern LocalAIHandler *__localAIHandler;
+[[js::name("net")]] extern Net *__net;
+[[js::name("systemPreferences")]] extern SystemPreferences *__systemPreferences;
+
+}  // namespace electron
+
+// `process.parentPort`: Electron puts it on `process`, not in its module.
+[[js::name("process")]] extern js::Object __electronProcess;
+
+}  // extern "JS"
+
+namespace electron {
+
+// The modules.
+inline LocalAIHandler *localAIHandler() { return __localAIHandler; }
+inline Net *net() { return __net; }
+inline ParentPort *parentPort() { return static_cast<ParentPort *>(__electronProcess.get("parentPort")); }
+inline SystemPreferences *systemPreferences() { return __systemPreferences; }
+
+inline js::Array<LanguageModelExpected *> LanguageModelCreateCoreOptions::expectedInputs() const { return __expectedInputs; }
+inline js::Array<LanguageModelExpected *> LanguageModelCreateCoreOptions::expectedOutputs() const { return __expectedOutputs; }
+inline js::Array<LanguageModelExpected *> LanguageModelCreateOptions::expectedInputs() const { return __expectedInputs; }
+inline js::Array<LanguageModelExpected *> LanguageModelCreateOptions::expectedOutputs() const { return __expectedOutputs; }
+inline js::Array<LanguageModelMessage *> LanguageModelCreateOptions::initialPrompts() const { return __initialPrompts; }
+inline js::Array<LanguageModelMessageContent *> LanguageModelMessage::content() const { return __content; }
+
+}  // namespace electron
