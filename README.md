@@ -1,4 +1,4 @@
-# cpp2js-electron-binding — Electron APIs
+# cpp2js-electron-binding: Electron APIs
 
 Every module of Electron 45 (D-150), namespace `electron::`, loaded with `require('electron')` at run time.
 
